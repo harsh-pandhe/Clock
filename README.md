@@ -1,45 +1,21 @@
-# Neon Time Display Web App
+# Neon Digital Clock Web App (Archived)
 
-This is a small web app that displays the current time in a neon-themed style. The time is updated every second, and the display features a stylish blockish font with a neon glow effect.
+> **Archive Notice:** This early learning/practice repository is archived as a read-only reference.
 
-## Getting Started
+## Overview
 
-1. Clone the repository:
+Minimal responsive neon-themed web clock displaying real-time updates.
 
-   ```bash
-   git clone https://github.com/harsh-pandhe/Clock.git
-   ```
-
-2. Open `index.html` in your web browser.
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-
-## Fonts Used
-
-- [Orbitron](https://fonts.google.com/specimen/Orbitron)
-- [Aldrich](https://fonts.google.com/specimen/Aldrich)
-
-## Styling
-
-- The background color is darkened for a sleek look.
-- The surrounding text uses the Aldrich font.
-- The time display uses the Orbitron font with a neon green color and a proper neon glow effect.
-
-## Customization
-
-- Feel free to modify the styles in the `styles.css` file to customize the appearance.
-- Adjust the font sizes, colors, and glow effects according to your preferences.
-
-## Acknowledgments
-
-- Fonts provided by Google Fonts.
+- **Stack:** HTML · CSS · JavaScript
+- **Repository Status:** Archived (read-only)
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+MIT License — see [LICENSE](./LICENSE).
 
-Harsh was here!!
+## Contact & Maintainer
+
+- **Author:** [Harsh Pandhe](https://github.com/harsh-pandhe) · Navi Mumbai, India
+- **Portfolio:** [harshpandhe.com](https://harshpandhe.com)
+- **LinkedIn:** [linkedin.com/in/harshpandhe](https://www.linkedin.com/in/harshpandhe/)
+- **Email:** [harshpandhehome@gmail.com](mailto:harshpandhehome@gmail.com)
